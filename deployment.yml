@@ -4,7 +4,7 @@ kind: Deployment
 metadata:
   name: deploy
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: swiggy
@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: naveenkumar30/paytm:flight
+          image: naveenkumar30/paytm:bus
           ports:
             - containerPort: 80
