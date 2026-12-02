@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: naveenkumar30/paytm:flight
+          image: reshu68/shippingservice:latest
           ports:
             - containerPort: 80
