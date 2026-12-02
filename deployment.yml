@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: reshu68/shippingservice:latest
+          image: nginx
           ports:
             - containerPort: 80
